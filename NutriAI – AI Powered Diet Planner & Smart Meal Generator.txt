@@ -1,0 +1,216 @@
+Core Features Your App Will Have
+1. AI Diet Planner
+
+User enters:
+
+Age, weight, height, gender
+
+Fitness goal (weight loss / gain / maintenance)
+
+Diet type (veg, non-veg, vegan, keto, high-protein etc.)
+
+AI generates:
+
+Daily calorie target
+
+7-day meal plan
+
+Portion sizes
+
+Macros breakdown (protein, carbs, fats)
+
+2. AI Recipe Generator From Available Ingredients
+
+User types:
+“I have eggs, rice, tomato, chicken…”
+
+AI responds with:
+
+3–5 recipe suggestions
+
+Steps to cook
+
+Calorie count per recipe
+
+Nutritional breakdown
+
+Alternatives if something is missing
+
+3. Food Logging + Health Tracking
+
+Log meals daily
+
+Auto-calculate calories + macros
+
+Weekly progress charts
+
+Track weight changes
+
+Recommend adjustments
+
+4. User Profiles & Authentication
+
+Signup/Login
+
+Save preferences + allergies
+
+Save diet plans
+
+History of logged meals
+
+5. Admin Panel (Optional but great for portfolio)
+
+Add/edit food items
+
+View user growth
+
+Analytics dashboard
+
+✅ 🚀 Tech Stack (Matches your skills perfectly)
+Frontend (React)
+
+React + Vite
+
+Redux/Context for state
+
+Tailwind or CSS
+
+Charts using Recharts or Chart.js
+
+Backend (Python)
+
+✅ FastAPI (recommended — modern & fast)
+Or
+✅ Django REST Framework
+
+Database
+
+PostgreSQL (Supabase / Neon)
+
+Tables like: users, meals, ingredients, recipes, logs, preferences
+
+AI Integration
+
+OpenAI API (GPT-4/5 model)
+
+OR a free HuggingFace model for recipe generation
+
+✅ 🗂 Project Architecture
+/frontend
+   /src
+      /components
+      /pages
+      /hooks
+      /context
+      /api
+
+/backend
+   /app
+      /routers
+      /models
+      /schemas
+      /services
+      /ai
+      /database
+
+✅ 🧠 AI Features in Detail
+✅ 1. Generate Diet Plan
+
+Prompt example:
+
+Input:
+
+Age: 25
+
+Weight: 67kg
+
+Height: 172cm
+
+Goal: Weight loss
+
+Diet preference: Vegetarian
+
+Output (AI):
+
+Daily calories: 1800 kcal
+
+Breakfast, lunch, dinner, snacks
+
+Macros
+
+Shopping list
+
+7-day plan in a table
+
+✅ 2. Recipes From Ingredients
+
+Prompt example:
+
+Input:
+“I have chicken, onions, garlic, rice. Make something under 600 calories.”
+
+AI Output:
+
+Recipe name
+
+Ingredients
+
+Steps
+
+Exact calories
+
+Substitutes if missing ingredients
+
+✅ 📊 Database Schema (Simple & Effective)
+Users
+
+| id | name | email | password | age | weight | height | diet_type | goal |
+
+Meals
+
+| id | user_id | recipe_id | date | calories | protein | carbs | fats |
+
+Recipes
+
+| id | name | ingredients | steps | calories | image_url |
+
+Ingredients
+
+| id | name | calories_per_gram |
+
+User_Ingredients (for suggestions)
+
+| user_id | ingredient_id | quantity |
+
+✅ 🧪 APIs To Build (FastAPI Example)
+User
+
+POST /auth/register
+
+POST /auth/login
+
+GET /user/profile
+
+PUT /user/update
+
+AI
+
+POST /ai/diet-plan
+
+POST /ai/recipe-from-ingredients
+
+POST /ai/meal-evaluation
+
+Meals
+
+POST /meals/log
+
+GET /meals/history
+
+DELETE /meals/:id
+
+Ingredients
+
+GET /ingredients
+
+POST /ingredients/user/add

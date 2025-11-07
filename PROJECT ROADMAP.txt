@@ -1,0 +1,102 @@
+Week 1 — Backend + Database
+
+Set up FastAPI project
+
+Create PostgreSQL database
+
+Build tables: Users, Recipes, Meals, Ingredients, UserIngredients
+
+Implement:
+
+User registration
+
+Login (JWT)
+
+Profile update
+
+Set up AI integration (OpenAI API)
+
+Create endpoints:
+
+/ai/diet-plan
+
+/ai/recipe-from-ingredients
+
+✅ Week 2 — Frontend UI (React)
+
+Set up React + Vite
+
+Create pages:
+
+Login / Register
+
+Dashboard
+
+Diet Plan Page
+
+Recipe Generator Page
+
+Meal Log Page
+
+Profile Page
+
+Global state with Context/Redux
+
+Connect backend APIs
+
+✅ Week 3 — Features + Data Visualization
+
+Implement meal logging
+
+Weekly calorie chart (Recharts or Chart.js)
+
+Progress tracking
+
+Diet plan history
+
+Recipe suggestions UI
+
+Notifications
+
+✅ Week 4 — Finishing + Deployment
+
+Deployment:
+
+Backend → Render/Railway
+
+Frontend → Vercel/Netlify
+
+DB → Supabase/Neon
+
+Add authentication guards
+
+Final UI polish
+
+README + Documentation
+
+Demo video for your portfolio
+
+
+1. Add Diet Plan Endpoint
+
+Generates a 7-day personalized meal plan.
+
+✅ 2. Add Recipe Generator Endpoint
+
+User gives ingredients → AI suggests recipes.
+
+✅ 3. Add Authentication (Register + Login + JWT)
+
+Create users and store their preferences.
+
+✅ 4. Add Database (PostgreSQL + SQLAlchemy)
+
+Store diet plans, meals, logs, etc.
+
+✅ 5. Start building the React Frontend
+
+UI for input, meal plan, recipe suggestions.
+
+✅ 6. Add Meal Logging + Weekly Charts
+
+Track calories, macros, progress.
